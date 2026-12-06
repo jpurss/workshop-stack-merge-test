@@ -1,0 +1,8 @@
+name: Fixture CI
+on: [pull_request, push]
+permissions: {}
+jobs:
+  fixture-check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Fictional fixture check'
